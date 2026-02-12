@@ -7,6 +7,12 @@ A modern, feature-rich Solana wallet explorer built with React Native and Expo. 
 ![Expo](https://img.shields.io/badge/Expo-54.0-000020?style=for-the-badge&logo=expo)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=for-the-badge&logo=typescript)
 
+## Video:
+
+https://github.com/user-attachments/assets/e4dcb0ae-3c9b-4286-9668-2ca0779fdef0
+
+
+
 ## Features
 
 ### Wallet Exploration
