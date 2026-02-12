@@ -1,4 +1,4 @@
-# SolTrack 🚀
+# SolTrack
 
 A modern, feature-rich Solana wallet explorer built with React Native and Expo. Track wallet balances, SPL tokens, and transaction history with a beautiful, intuitive interface.
 
@@ -7,21 +7,24 @@ A modern, feature-rich Solana wallet explorer built with React Native and Expo. 
 ![Expo](https://img.shields.io/badge/Expo-54.0-000020?style=for-the-badge&logo=expo)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=for-the-badge&logo=typescript)
 
-## ✨ Features
+## Features
 
 ### Wallet Exploration
+
 - **Real-time Balance Tracking** - View SOL balance with formatted display
 - **SPL Token Support** - Browse all SPL tokens held by a wallet
 - **Transaction History** - View recent transactions with status indicators
 - **Quick Search** - Fast wallet address lookup with search history
 
-### 🎨 Modern UI/UX
+### Modern UI/UX
+
 - **Dark Theme** - Beautiful dark mode optimized for Solana branding
 - **Card-based Layout** - Clean, organized information display
 - **Responsive Design** - Works seamlessly on iOS, Android, and Web
 - **Smooth Animations** - Polished interactions and transitions
 
 ### 🛠️ Advanced Features
+
 - **Copy to Clipboard** - One-tap copy for addresses and token mints
 - **Search History** - Quick access to recently searched wallets
 - **External Links** - Direct links to Solscan for detailed views
@@ -29,7 +32,8 @@ A modern, feature-rich Solana wallet explorer built with React Native and Expo. 
 - **Loading States** - Clear feedback during data fetching
 - **Error Handling** - User-friendly error messages
 
-### 📊 Dashboard Stats
+### Dashboard Stats
+
 - **Balance Overview** - Formatted SOL balance display
 - **Token Count** - Total SPL tokens held
 - **Transaction Count** - Recent transaction summary
@@ -47,17 +51,20 @@ A modern, feature-rich Solana wallet explorer built with React Native and Expo. 
 ### Installation
 
 1. **Clone the repository**
+
    ```bash
    git clone <repository-url>
    cd sol-track
    ```
 
 2. **Install dependencies**
+
    ```bash
    npm install
    ```
 
 3. **Start the development server**
+
    ```bash
    npm start
    # or
@@ -145,6 +152,7 @@ const RPC = "https://api.mainnet-beta.solana.com";
 ### Build Configuration
 
 Edit `app.json` to customize:
+
 - App name and slug
 - Bundle identifiers
 - Icons and splash screens
@@ -183,7 +191,6 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
-
 
 ## 🙏 Acknowledgments
 
